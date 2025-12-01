@@ -1,0 +1,5 @@
+pytesseract==0.3.13
+Pillow>=8.0.0
+pandas>=2.0.0
+camelot-py>=1.0.9
+pdfplumber>=0.7.0
